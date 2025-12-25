@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menu Lucky Pizza</title>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Lato:wght@400;700&display=swap');
+
+    body {
+        font-family: 'Lato', sans-serif;
+        background-color: #fdfbf7; /* Off-white paper look */
+        color: #333;
+        margin: 0;
+        padding: 40px;
+        line-height: 1.6;
+    }
+
+    .menu-container {
+        max-width: 1000px;
+        margin: 0 auto;
+        background: #fff;
+        padding: 40px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        border: 2px solid #ce2029; /* Italian Red */
+    }
+
+    h1 {
+        font-family: 'Playfair Display', serif;
+        text-align: center;
+        color: #ce2029;
+        font-size: 3.5em;
+        margin-bottom: 10px;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+    }
+
+    .subtitle {
+        text-align: center;
+        color: #008c45; /* Italian Green */
+        font-size: 1.2em;
+        margin-bottom: 40px;
+        font-style: italic;
+        border-bottom: 1px solid #ddd;
+        padding-bottom: 20px;
+    }
+
+    h2 {
+        font-family: 'Playfair Display', serif;
+        color: #008c45;
+        border-bottom: 2px solid #ce2029;
+        display: inline-block;
+        padding-bottom: 5px;
+        margin-top: 40px;
+        margin-bottom: 20px;
+        text-transform: uppercase;
+    }
+
+    .grid-section {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px 40px;
+    }
+
+    .menu-item {
+        margin-bottom: 15px;
+        break-inside: avoid;
+    }
+
+    .item-header {
+        display: flex;
+        justify-content: space-between;
+        font-weight: 700;
+        font-size: 1.1em;
+    }
+
+    .item-name {
+        color: #222;
+    }
+
+    .item-price {
+        color: #ce2029;
+    }
+
+    .item-desc {
+        font-size: 0.9em;
+        color: #666;
+        font-style: italic;
+    }
+
+    .burger-menu-box {
+        background-color: #f9f9f9;
+        border: 1px dashed #333;
+        padding: 20px;
+        margin-top: 20px;
+    }
+
+    .footer {
+        text-align: center;
+        margin-top: 50px;
+        font-size: 0.8em;
+        color: #888;
+    }
+
+    @media (max-width: 768px) {
+        .grid-section {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>
+</head>
+<body>
+
+<div class="menu-container">
+    <h1>Lucky Pizza</h1>
+    <div class="subtitle">Autentica Cucina Italiana</div>
+
+    <h2>🍕 Le Nostre Pizze</h2>
+    <div class="grid-section">
+        <div class="menu-item">
+            <div class="item-header"><span class="item-name">Marinara</span> <span class="item-price">€ 5,00</span></div>
+            <div class="item-desc">Pomodoro, aglio, origano</div>
+        </div>
+        <div class="menu-item">
+            <div class="item-header"><span class="item-name">Margherita</span> <span class="item-price">€ 6,00</span></div>
+            <div class="item-desc">Pomodoro, mozzarella fior di latte</div>
+        </div>
+        <div class="menu-item">
+            <div class="item-header"><span class="item-name">Doppia Mozzarella</span> <span class="item-price">€ 7,00</span></div>
+            <div class="item-desc">Pomodoro, doppia mozzarella fior di latte</div>
+        </div>
+        <div class="menu-item">
+            <div class="item-header"><span class="item-name">Pugliese</span> <span class="item-price">€ 7,00</span></div>
+            <div class="item-desc">Pomodoro, mozzarella fior di latte, cipolla</div>
+        </div>
+        <div class="menu-item">
+            <div class="item-header"><span class="item-name">Prosciutto Cotto</span> <span class="item-price">€ 8,00</span></div>
+            <div class="item-desc">Pomodoro, mozzarella fior di latte, prosciutto cotto</div>
+        </div>
+        <div class="menu-item">
+            <div class="item-header"><span class="item-name">San Daniele</span> <span class="item-price">€ 9,00</span></div>
+            <div class="item-desc">Pomodoro, mozzarella, prosciutto crudo S. Daniele, rucola</div>
+        </div>
+        <div class="menu-item">
+            <div class="item-header"><span class="item-name">Salame Calabrese</span> <span class="item-price">€ 8,00</span></div>
+            <div class="item-desc">Pomodoro, mozzarella fior di latte, salame piccante</div>
+        </div>
+        <div class="menu-item">
+            <div class="item-header"><span class="item-name">Diavola</span> <span class="item-price">€ 9,00</span></div>
+            <div class="item-desc">Pomodoro, mozzarella, salame piccante, peperoni</div>
+        </div>
+        <div class="menu-item">
+            <div class="item-header"><span class="item-name">Tonno e Cipolla</span> <span class="item-price">€ 9,00</span></div>
+            <div class="item-desc">Pomodoro, mozzarella fior di latte, tonno, cipolla</div>
+        </div>
+        <div class="menu-item">
+            <div class="item-header"><span class="item-name">Quattro Formaggi</span> <span class="item-price">€ 9,50</span></div>
+            <div class="item-desc">Pomodoro, mozzarella fior di latte, formaggi misti</div>
+        </div>
+         <div class="menu-item">
+            <div class="item-header"><span class="item-name">Verdure</span> <span class="item-price">€ 9,00</span></div>
+            <div class="item-desc">Pomodoro, mozzarella fior di latte, verdure miste</div>
+        </div>
+        <div class="menu-item">
+            <div class="item-header"><span class="item-name">Siciliana</span> <span class="item-price">€ 9,00</span></div>
+            <div class="item-desc">Pomodoro, mozzarella, acciughe, capperi, salame piccante</div>
+        </div>
+        <div class="menu-item">
+            <div class="item-header"><span class="item-name">Pizza Kebab</span> <span class="item-price">€ 9,00</span></div>
+            <div class="item-desc">Pomodoro, mozzarella, kebab, insalata, pomodorini, salse</div>
+        </div>
+        <div class="menu-item">
+            <div class="item-header"><span class="item-name">Capricciosa</span> <span class="item-price">€ 9,00</span></div>
+            <div class="item-desc">Pomodoro, mozzarella, funghi, carciofi</div>
+        </div>
+        <div class="menu-item">
+            <div class="item-header"><span class="item-name">Quattro Stagioni</span> <span class="item-price">€ 9,00</span></div>
+            <div class="item-desc">Pomodoro, mozzarella, prosciutto, funghi, olive, carciofi</div>
+        </div>
+         <div class="menu-item">
+            <div class="item-header"><span class="item-name">Würstel e Patatine</span> <span class="item-price">€ 8,50</span></div>
+            <div class="item-desc">Pomodoro, mozzarella, patatine fritte, würstel</div>
+        </div>
+    </div>
+
+    <h2>⭐ Pizze Speciali</h2>
+    <div class="grid-section">
+        <div class="menu-item">
+            <div class="item-header"><span class="item-name">Lucky Pizza</span> <span class="item-price">€ 10,00</span></div>
+            <div class="item-desc">Pomodoro, mozzarella, spinata, capperi, peperoni, gorgonzola, cipolla, aglio</div>
+        </div>
+        <div class="menu-item">
+            <div class="item-header"><span class="item-name">Altoatesina</span> <span class="item-price">€ 10,00</span></div>
+            <div class="item-desc">Pomodoro, mozzarella, formaggio di malga, speck, cipolla</div>
+        </div>
+        <div class="menu-item">
+            <div class="item-header"><span class="item-name">Nduja</span> <span class="item-price">€ 10,50</span></div>
+            <div class="item-desc">Pomodoro, bufala, ’nduja piccante, aglio, olive, gorgonzola</div>
+        </div>
+        <div class="menu-item">
+            <div class="item-header"><span class="item-name">Fantasia</span> <span class="item-price">€ 10,50</span></div>
+            <div class="item-desc">Pomodoro, mozzarella, prosciutto, funghi, spinata, uovo, maionese</div>
+        </div>
+        <div class="menu-item">
+            <div class="item-header"><span class="item-name">Mediterranea</span> <span class="item-price">€ 10,50</span></div>
+            <div class="item-desc">Pomodoro, bufala, spinata calabra, olive, pomodorini freschi</div>
+        </div>
+         <div class="menu-item">
+            <div class="item-header"><span class="item-name">Calzone</span> <span class="item-price">€ 10,00</span></div>
+            <div class="item-desc">Pomodoro, mozzarella, spinaci, ricotta, spinata, grana, aglio</div>
+        </div>
+        <div class="menu-item">
+            <div class="item-header"><span class="item-name">Burrata</span> <span class="item-price">€ 10,50</span></div>
+            <div class="item-desc">Pomodoro, mozzarella, burrata DOP, pomodori secchi, grana, zucchine</div>
+        </div>
+        <div class="menu-item">
+            <div class="item-header"><span class="item-name">Chicken Masala</span> <span class="item-price">€ 9,50</span></div>
+            <div class="item-desc">Pomodoro, mozzarella, pollo, spezie indiane, cipolla rossa</div>
+        </div>
+        <div class="menu-item">
+            <div class="item-header"><span class="item-name">Trevigiana</span> <span class="item-price">€ 9,00</span></div>
+            <div class="item-desc">Pomodoro, mozzarella fior di latte, radicchio, salsiccia</div>
+        </div>
+    </div>
+
+    <h2>🍔 Burger & Menu</h2>
+    <div class="grid-section">
+        <div class="menu-item">
+            <div class="item-header"><span class="item-name">Cheeseburger</span> <span class="item-price">€ 6,50</span></div>
+            <div class="item-desc">Maiale 100%, cipolla, pomodoro, formaggio, insalata, maionese</div>
+        </div>
+        <div class="menu-item">
+            <div class="item-header"><span class="item-name">Chicken Burger</span> <span class="item-price">€ 7,00</span></div>
+            <div class="item-desc">Cotoletta di pollo, cetrioli, cipolla, salsa al curry</div>
+        </div>
+        <div class="menu-item">
+            <div class="item-header"><span class="item-name">Veggie Burger</span> <span class="item-price">€ 7,00</span></div>
+            <div class="item-desc">Falafel fatti in casa, pomodoro, cipolla, cetrioli, salsa tzatziki</div>
+        </div>
+        <div class="menu-item">
+            <div class="item-header"><span class="item-name">Smashburger</span> <span class="item-price">€ 10,50</span></div>
+            <div class="item-desc">Manzo, cheddar, cipolla, jalapeño, maionese fatta in casa</div>
+        </div>
+    </div>
+    
+    <div class="burger-menu-box">
+        <div class="item-header" style="color:#ce2029; margin-bottom:10px;">🍟 MENU BURGER (Burger + Patatine + Bibita)</div>
+        <div class="grid-section">
+             <div class="menu-item" style="margin:0;">
+                <div class="item-header"><span class="item-name">Menu Cheeseburger</span> <span class="item-price">€ 9,50</span></div>
+            </div>
+             <div class="menu-item" style="margin:0;">
+                <div class="item-header"><span class="item-name">Menu Chicken / Veggie</span> <span class="item-price">€ 10,00</span></div>
+            </div>
+             <div class="menu-item" style="margin:0;">
+                <div class="item-header"><span class="item-name">Menu Smashburger</span> <span class="item-price">€ 13,50</span></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="grid-section">
+        <div>
+            <h2>🍝 Pasta</h2>
+            <div class="menu-item">
+                <div class="item-header"><span class="item-name">Spaghetti Aglio Olio</span> <span class="item-price">€ 6,50</span></div>
+            </div>
+            <div class="menu-item">
+                <div class="item-header"><span class="item-name">Spaghetti Bolognese</span> <span class="item-price">€ 8,50</span></div>
+            </div>
+            <div class="menu-item">
+                <div class="item-header"><span class="item-name">Maccheroni Formaggio</span> <span class="item-price">€ 8,50</span></div>
+            </div>
+            <div class="menu-item">
+                <div class="item-header"><span class="item-name">Maccheroni Chicken</span> <span class="item-price">€ 8,50</span></div>
+            </div>
+             <div class="menu-item">
+                <div class="item-header"><span class="item-name">Maccheroni Pastore</span> <span class="item-price">€ 9,50</span></div>
+                <div class="item-desc">Ragù, funghi, prosciutto, panna</div>
+            </div>
+        </div>
+        <div>
+            <h2>🍖 Piatti di Carne</h2>
+             <div class="menu-item">
+                <div class="item-header"><span class="item-name">Wiener Schnitzel</span> <span class="item-price">€ 10,50</span></div>
+                <div class="item-desc">Pollo o maiale con patatine</div>
+            </div>
+             <div class="menu-item">
+                <div class="item-header"><span class="item-name">Butter Chicken</span> <span class="item-price">€ 12,00</span></div>
+                <div class="item-desc">Pollo al curry, riso, pane fatto in casa</div>
+            </div>
+             <div class="menu-item">
+                <div class="item-header"><span class="item-name">Tagliata di Manzo</span> <span class="item-price">€ 17,00</span></div>
+                <div class="item-desc">Rucola, grana, patate al forno</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="grid-section">
+        <div>
+            <h2>🥗 Contorni</h2>
+            <div class="menu-item">
+                <div class="item-header"><span class="item-name">Patatine Fritte</span> <span class="item-price">€ 4,00</span></div>
+            </div>
+            <div class="menu-item">
+                <div class="item-header"><span class="item-name">Insalata Mista</span> <span class="item-price">€ 6,00</span></div>
+                <div class="item-desc">Con bocconcini di mozzarella</div>
+            </div>
+            <div class="menu-item">
+                <div class="item-header"><span class="item-name">Insalata di Tonno</span> <span class="item-price">€ 8,00</span></div>
+            </div>
+        </div>
+        <div>
+            <h2>🥤 Bevande</h2>
+            <div class="menu-item">
+                <div class="item-header"><span class="item-name">Bibite (Cola, Fanta, etc)</span> <span class="item-price">€ 2,00</span></div>
+            </div>
+             <div class="menu-item">
+                <div class="item-header"><span class="item-name">Birra Forst</span> <span class="item-price">€ 2,00</span></div>
+            </div>
+             <div class="menu-item">
+                <div class="item-header"><span class="item-name">Vino / Prosecco (btg)</span> <span class="item-price">€ 11,50</span></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        Lucky Pizza • Buon Appetito
+    </div>
+</div>
+
+</body>
+</html>
